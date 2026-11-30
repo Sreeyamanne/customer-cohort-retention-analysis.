@@ -43,8 +43,7 @@ These are hypotheses to test, not proven conclusions.
 ## Dashboard
 Live dashboard: https://public.tableau.com/app/profile/sreeya.manne/viz/E-CommerceCustomerInsightsDashboard/Dashboard1
 
-<img width="1280" height="832" alt="image" src="https://github.com/user-attachments/assets/f62333e0-3dde-4705-bcdf-d1835854bf9e" />
-<img width="2688" height="980" alt="image" src="https://github.com/user-attachments/assets/f9b5fa98-7d90-461a-aa22-700753fbff9a" />
+<img width="2058" height="1784" alt="image" src="https://github.com/user-attachments/assets/8c16b645-b51c-4a58-8545-e17395d81976" />
 
 ## How to reproduce
 1. Load the Olist tables into BigQuery.
