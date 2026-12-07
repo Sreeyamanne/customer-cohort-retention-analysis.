@@ -39,7 +39,7 @@ SQL techniques: CTEs, window functions (`FIRST_VALUE`, `NTILE`), date functions,
 3. Even 1–3 days late triples the bad-review rate (32.1%), which rises to about 80% at 8+ days late.
 4. Arriving well ahead of the estimate barely helps (9.0% vs 10.8%), so avoiding lateness matters more than speed.
 
-![Bad reviews by delivery delay](python/delivery_delay_chart.png)
+<img src="https://github.com/Sreeyamanne/customer-cohort-retention-analysis./blob/main/python/delivery_delay_chart.png" />
 
 ## Recommendations
 These are hypotheses to test, not proven conclusions.
